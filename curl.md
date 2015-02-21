@@ -3,6 +3,9 @@ The following section provides some examples how to use the commandline tool 'cu
 If you want to test the Imixs Rest API you need to authenticate aginst the server using basic authentification. This is an example how to send username/password along with a GET request:
 
     curl --user admin:mypassword http://localhost:8080/imixs-microservice/workflow/worklist
+
+(The default password for user 'admin' is 'adminadmin')
+
 This examples returns the worklist for the User 'admin' from a Imixs-Workflow Rest Service running on localhost port 8080.
 
 If you don't specify the media type Imixs-Workflow will return an HTML output. You can see this also in your Browser. But Imixs-Workflow also supports the media types JSON and XML. To request the same URL in JSON you can add a Header parameter like this:
